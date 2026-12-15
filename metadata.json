@@ -1,0 +1,6 @@
+{
+  "name": "Аудиторный фонд — портал бронирования",
+  "description": "Информационная система бронирования аудиторий и переносного оборудования учебного заведения.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0f172a;
+    background-color: #f8fafc;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  body.printing-pass * {
+    visibility: hidden;
+  }
+  body.printing-pass #digital-pass-printable,
+  body.printing-pass #digital-pass-printable * {
+    visibility: visible;
+  }
+  body.printing-pass #digital-pass-printable {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 24px;
+    background: #ffffff;
+    box-shadow: none;
+    border: 1px solid #cbd5e1;
+  }
+  body.printing-report * {
+    visibility: hidden;
+  }
+  body.printing-report #dispatcher-report-printable,
+  body.printing-report #dispatcher-report-printable * {
+    visibility: visible;
+  }
+  body.printing-report #dispatcher-report-printable {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 16px;
+    background: #ffffff;
+  }
+}
